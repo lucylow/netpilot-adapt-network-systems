@@ -14,6 +14,9 @@ NetPilot explores adaptive network engineering through topology modeling, networ
 
 The project provides a foundation for investigating how software-defined networking, network automation, telemetry, optimization algorithms, and AI-assisted decision-making can work together.
 
+
+![](https://github.com/lucylow/netpilot-adapt-network-systems/blob/main/NetPilot%20Adaptive%20Network%20Systems%20Infographic.png?raw=true)
+
 **Project links**
 
 - GitHub: https://github.com/lucylow/netpilot-adapt-network-systems
