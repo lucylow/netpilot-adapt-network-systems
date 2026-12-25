@@ -22,6 +22,7 @@ The project provides a foundation for investigating how software-defined network
 - GitHub: https://github.com/lucylow/netpilot-adapt-network-systems
 - Interactive demo: https://netpilot-hjarfczm.manus.space/
 
+![](https://github.com/lucylow/netpilot-adapt-network-systems/blob/main/5435.png?raw=true)
 ---
 
 # Table of Contents
